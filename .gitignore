@@ -1,0 +1,14 @@
+# Neovim-generated / machine-local state — never committed.
+# The reproducible source of truth is nvim/ + nvim/lazy-lock.json.
+nvim/plugin/
+nvim/after/
+nvim/spell/
+nvim/.luarc.json
+nvim/coc-settings.json
+**/.DS_Store
+
+# Claude Code local session settings
+.claude/
+
+# NvChad writes a chadrc template + base46 cache into stdpath("data"),
+# not into this repo, so nothing else needs ignoring here.
