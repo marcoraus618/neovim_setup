@@ -99,6 +99,7 @@ local plugins = {
         "clang-format",
         "codelldb",
         "rust-analyzer",
+        "lua-language-server",
       },
     },
   },
